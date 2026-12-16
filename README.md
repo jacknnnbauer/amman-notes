@@ -159,6 +159,10 @@
 - 佩特拉卡兹尼神殿：Vyacheslav Argenberg（CC BY 4.0）
 - 瓦迪拉姆：Vyacheslav Argenberg（CC BY 4.0）
 
+## 附：死海矿物护肤礼盒选购手册
+
+[Rivage 死海矿物护肤礼盒 · 送礼选购手册（PDF，12 页）](docs/Rivage死海矿物护肤礼盒送礼选购手册.pdf)：7 套产品的内容与功效、用法、点评排名、送礼与预算建议、携带提醒。产品资料整理自品牌官网 rivagecare.com（2026 年 12 月查阅），照片为店内拍摄，标价为约旦第纳尔（JOD）。
+
 ## License
 
 MIT
